@@ -22,7 +22,7 @@ We are yet to decide if we will be using LDRs or IR LEDs as our sensing mechanis
 NA
 
 ## Previously Discussed Contents
-We shall make use of our learnings in the assignments about socket communication for our project, since we use this to talk between out two Raspberry 
+We shall make use of our learnings from the assignments about socket communication for our project, since we use this to talk between our two Raspberry 
 Pis. We shall also use the learnings and usage of Buildroot that we studied in this course for this project.
 
 ## New Content
