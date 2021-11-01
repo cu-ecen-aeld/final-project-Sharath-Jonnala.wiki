@@ -1,5 +1,3 @@
-This page is a template for final project related scheduling tasks
-
 ## Helpful markdown links:
 [organizing-information-with-tables](https://help.github.com/en/articles/organizing-information-with-tables)
 
@@ -27,12 +25,14 @@ We will use Buildroot for this project.
 We shall use Raspberry Pi as our Hardware for this project. 
 
 ## Open Source Projects Used
+NA
 
 ## Previously Discussed Contents
 We shall make use of our learnings in the assignments about socket communication for our project, since we use this to talk between out two R-Pis. We shall also
 
 
 ## New Content
+
 
 ## Shared Material
 
