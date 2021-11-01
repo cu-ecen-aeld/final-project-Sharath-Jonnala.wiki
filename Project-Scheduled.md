@@ -12,9 +12,9 @@ Please use these status icons for the status column:
 ## Project Backlog
 | Target Milestone | Status             | Owner            | Issue Link       |
 | ---------------- | -------------      | ---------------- | ---------------- |
-| Sprint 1     | :heavy_plus_sign:  | Dan              | |
-| Sprint 1     | :red_circle:       | Dan              | |
-| Sprint 1     | :x:                | Dan              | |
+| Sprint 1     | :heavy_plus_sign:  | TBD              | |
+| Sprint 1     | :red_circle:       | TBD              | |
+| Sprint 1     | :x:                | TBD              | |
 | Sprint 2     | :red_circle:       | TBD              | |
 | Sprint 2     | :red_circle:       | TBD              | |
 | Sprint 3     | :red_circle:       | TBD              | |
