@@ -14,4 +14,3 @@ Please use these status icons for the status column:
 | ---------------- | -------------      | ---------------- | ---------------- |
 | Sprint 1     | :x:  | Sharath              | [Buildroot configuration for receiver](https://github.com/cu-ecen-aeld/final-project-Sharath-Jonnala/issues/1) |
 | Sprint 1     |   :x:     | Chaithra              | |
-| Sprint 1     |             | TBD              | |
