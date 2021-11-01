@@ -33,8 +33,8 @@ Please use these status icons for the status column:
 ## Group Overview
 
 ## Team project members:
-# Chaithra Suresh
-# Sharath Jonnala
+Chaithra Suresh
+Sharath Jonnala
 
 ## Schedule Page:
 
