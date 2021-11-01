@@ -47,6 +47,7 @@ Sharath's responsibilities:
 * Process and organize the sensor data
 * Compile and configure Buildroot
 * Process the received data to mirror the scanned object
+
 Chaithra's responsibilities:
 * Interfacing the sensor array with the R-Pi
 * Transmit over the socket
