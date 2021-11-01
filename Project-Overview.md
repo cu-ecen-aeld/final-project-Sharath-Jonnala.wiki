@@ -57,4 +57,4 @@ Chaithra's responsibilities:
 * Display this data in an appropriate format
 
 ## Schedule Page
-[Project Schedule](https://github.com/cu-ecen-aeld/final-project-Sharath-Jonnala/wiki/Project-Schedule)
+[Project Schedule](https://github.com/cu-ecen-aeld/final-project-chaisuresh/wiki/Project-Schedule)
