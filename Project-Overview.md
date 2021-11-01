@@ -33,6 +33,7 @@ NA
 
 ## Source Code Organization
 Buildroot base will in this [GithubLink](https://github.com/cu-ecen-aeld/final-project-chaisuresh)
+
 Sensor data and other interface code will be in this [GithubLink](https://github.com/cu-ecen-aeld/final-project-Sharath-Jonnala)
 
 ## Team project members
