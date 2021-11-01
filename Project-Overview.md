@@ -14,7 +14,10 @@ Please use these status icons for the status column:
 
 :red_circle: Blocked (Issue should include DoD and contain link to blocker)
 
+# 2D Object Scanner 
 ## Overview
+This goal of this project is to create a 2D object scanner by creating an array of IR emitter-receiver LEDs or ambient light sensors (TBD) and send this data over to another application via socket programming. The received data at is then transformed into the corresponding shape/outline of the target object and displayed.
+
 
 ## Target Build System
 
