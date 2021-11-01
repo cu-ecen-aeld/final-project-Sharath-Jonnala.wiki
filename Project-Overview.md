@@ -16,10 +16,11 @@ Please use these status icons for the status column:
 
 # 2D Object Scanner 
 ## Overview
-This goal of this project is to create a 2D object scanner by creating an array of IR emitter-receiver LEDs or ambient light sensors (TBD) and send this data over to another application via socket programming. The received data at is then transformed into the corresponding shape/outline of the target object and displayed.
+The goal of this project is to create a 2D object scanner by creating an array of IR emitter-receiver LEDs or a Light-Dependent Photoresistor (TBD) and send this data over to another application via socket programming. The received data is then transformed into the corresponding shape/outline of the target object and will be displayed.
 
 
 ## Target Build System
+Buildroot
 
 ## Hardware Platform
 
@@ -37,6 +38,7 @@ This goal of this project is to create a 2D object scanner by creating an array 
 
 ## Team project members:
 Chaithra Suresh
+
 Sharath Jonnala
 
 ## Schedule Page:
