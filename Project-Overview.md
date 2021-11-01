@@ -38,6 +38,7 @@ Sensor data and other interface code will be in this [GithubLink](https://github
 
 ## Team project members
 -Chaithra Suresh
+
 -Sharath Jonnala
 
 ## Group Overview
