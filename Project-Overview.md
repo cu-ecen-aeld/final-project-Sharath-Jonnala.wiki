@@ -32,9 +32,9 @@ The light sensing is new content for us. We also need to explore and verify the 
 NA
 
 ## Source Code Organization
-Buildroot base will in this [GithubLink](https://github.com/cu-ecen-aeld/final-project-chaisuresh)
+Buildroot base will in this [Github link](https://github.com/cu-ecen-aeld/final-project-chaisuresh)
 
-Sensor data and other interface code will be in this [GithubLink](https://github.com/cu-ecen-aeld/final-project-Sharath-Jonnala)
+Sensor data and other interface code will be in this [Github link](https://github.com/cu-ecen-aeld/final-project-Sharath-Jonnala)
 
 ## Team project members
 -Chaithra Suresh
