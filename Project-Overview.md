@@ -14,6 +14,30 @@ Please use these status icons for the status column:
 
 :red_circle: Blocked (Issue should include DoD and contain link to blocker)
 
+## Overview
+
+## Target Build System
+
+## Hardware Platform
+
+## Open Source Projects Used
+
+## Previously Discussed Content
+
+## New Content
+
+## Shared Material
+
+## Source Code Organization
+
+## Group Overview
+
+## Team project members:
+# Chaithra Suresh
+# Sharath Jonnala
+
+## Schedule Page:
+
 ## Project Backlog
 | Target Milestone | Status             | Owner            | Issue Link       |
 | ---------------- | -------------      | ---------------- | ---------------- |
