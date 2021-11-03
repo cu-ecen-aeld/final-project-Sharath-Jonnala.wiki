@@ -12,6 +12,6 @@ Please use these status icons for the status column:
 ## Project Backlog
 | Target Milestone | Status             | Owner            | Issue Link       |
 | ---------------- | -------------      | ---------------- | ---------------- |
-| Sprint 1     | :x:  | Sharath              | [Buildroot configuration for receiver](https://github.com/cu-ecen-aeld/final-project-Sharath-Jonnala/issues/1) |
+| Sprint 1     | :heavy_plus_sign:  | Sharath              | [Buildroot configuration for receiver](https://github.com/cu-ecen-aeld/final-project-Sharath-Jonnala/issues/1) |
 | Sprint 1     |   :x:     | Chaithra              | [Buildroot configuration for Transmitter](https://github.com/cu-ecen-aeld/final-project-chaisuresh/issues/2)|
 | Sprint 1      |  :heavy_check_mark:      | Chaithra              | [Decide and Order Sensors](https://github.com/cu-ecen-aeld/final-project-chaisuresh/issues/2) |
