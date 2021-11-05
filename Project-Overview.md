@@ -43,9 +43,13 @@ Sensor data and other interface code will be in this [Github link](https://githu
 
 ## Team project members
 -Chaithra Suresh
-
+ Role: 
+* Hardware bring-up and interfacing with RPi
+* Integrate the sensor interfaced code with buildroot and program it to the RPi
 -Sharath Jonnala
-
+Role
+* Create algorithm for converting sensor data to a presentable format that represents the scanned object
+* Integrate the conversion algorithm with buildroot and program it to the other Rpi 
 ## Group Overview
 Sharath's responsibilities:
 * Create the 10x10 LED sensor array
