@@ -6,7 +6,7 @@ The goal of this project is to create a 2D object scanner by creating a 10x10 ar
 The main goal of this project is to interface the solar cell and LED array with an RPi to get appropriate readings corresponding to object blocking the light and implement this interface as a sender-receiver model where the receiver receives the sensor data and converts it into a presentable format. This transmission of data happens over socket communication. The main motivation is to learn interfacing of sensors as the device drivers with Linux kernel and create and dump this kernel image onto the RPi to observe a fully functional 2D scanner.
 
 ### Block Diagram 
-![block diagram](https://github.com/cu-ecen-aeld/final-project-chaisuresh/blob/master/wiki_images/Block-diagram.png)
+![block diagram](https://github.com/cu-ecen-aeld/final-project-Sharath-Jonnala/blob/master/Wiki_images/block_diagram.png)
 
 
 ## Target Build System
