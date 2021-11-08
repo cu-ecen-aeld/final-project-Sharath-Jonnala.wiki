@@ -1,7 +1,3 @@
-This page is a template for final project related scheduling tasks
-
-## Helpful markdown links:
-[organizing-information-with-tables](https://help.github.com/en/articles/organizing-information-with-tables)
 # 2D Object Scanner 
 ## Overview
 The goal of this project is to create a 2D object scanner by creating a 10x10 array of smart LEDs and sensing the voltage on the solar cell. This data is sent over to another application via socket programming. The received data is then transformed into the corresponding shape/outline of the target object and displayed as a matrix. We will use Raspberry Pi for the same and have two Raspberry Pis talking via socket communication. The choice between LDR and IR sensors depends on the sensors available and their sensing angle as each sensor in our array needs to independently acquire data without the neighboring sensor disturbing it. 
