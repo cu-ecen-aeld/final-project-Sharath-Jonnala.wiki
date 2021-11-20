@@ -17,7 +17,10 @@ We shall use Raspberry Pi as our Hardware for this project.
 We shall use Solar cell and LED array as our sensing mechanism. 
 
 ## Open Source Projects Used
-NA
+
+- [Nokia5110 library](https://github.com/bitbank2/nokia5110)
+
+- [ArmbianIO library](https://github.com/bitbank2/ArmbianIO)
 
 ## Previously Discussed Contents
 We shall make use of our learnings from the assignments about socket communication for our project, since we use this to talk between our two Raspberry Pis. We shall also use the learnings and usage of Buildroot that we studied in this course for this project.  
