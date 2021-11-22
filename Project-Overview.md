@@ -13,8 +13,11 @@ The main goal of this project is to interface the solar cell and LED array with 
 We will use Buildroot for this project. 
 
 ## Hardware Platform
+
 We shall use Raspberry Pi as our Hardware for this project. 
+
 We shall use Solar cell and LED array as our sensing mechanism.
+
 We shall use the Nokia5110 LCD to display the 2D shapes on the receiver Raspberry Pi
 
 ## Open Source Projects Used
