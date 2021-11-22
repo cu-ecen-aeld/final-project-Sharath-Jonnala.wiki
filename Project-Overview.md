@@ -1,6 +1,6 @@
 # 2D Object Scanner 
 ## Overview
-The goal of this project is to create a 2D object scanner by creating a 10x10 array of smart LEDs and sensing the voltage on the solar cell. This data is sent over to another application via socket programming. The received data is then transformed into the corresponding shape/outline of the target object and displayed as a matrix on LCD. We will use Raspberry Pi for the same and have two Raspberry Pis talking via socket communication. The choice between LDR and IR sensors depends on the sensors available and their sensing angle as each sensor in our array needs to independently acquire data without the neighboring sensor disturbing it. 
+The goal of this project is to create a 2D object scanner by creating a 16x16 array of smart LEDs and sensing the voltage on the solar cell. This data is sent over to another application via socket programming. The received data is then transformed into the corresponding shape/outline of the target object and displayed as a matrix on LCD. We will use Raspberry Pi for the same and have two Raspberry Pis talking via socket communication. The choice between LDR and IR sensors depends on the sensors available and their sensing angle as each sensor in our array needs to independently acquire data without the neighboring sensor disturbing it. 
 
 ### Goals and Motivation
 The main goal of this project is to interface the solar cell and LED array with an RPi to get appropriate readings corresponding to object blocking the light and implement this interface as a sender-receiver model where the receiver receives the sensor data and converts it into a presentable format. This transmission of data happens over socket communication. The main motivation is to learn interfacing of sensors as the device drivers with Linux kernel and create and dump this kernel image onto the RPi to observe a fully functional 2D scanner.
@@ -14,7 +14,8 @@ We will use Buildroot for this project.
 
 ## Hardware Platform
 We shall use Raspberry Pi as our Hardware for this project. 
-We shall use Solar cell and LED array as our sensing mechanism. 
+We shall use Solar cell and LED array as our sensing mechanism.
+We shall use the Nokia5110 LCD to display the 2D shapes on the receiver Raspberry Pi
 
 ## Open Source Projects Used
 
@@ -26,7 +27,7 @@ We shall use Solar cell and LED array as our sensing mechanism.
 We shall make use of our learnings from the assignments about socket communication for our project, since we use this to talk between our two Raspberry Pis. We shall also use the learnings and usage of Buildroot that we studied in this course for this project.  
 
 ## New Content
-The light sensing is new content for us. We also need to explore and verify the socket communication between two Raspberry Pis on buildroot.  
+The light sensing is new content for us. We also need to explore and verify the socket communication between two Raspberry Pis on buildroot.
 
 ## Shared Material 
 NA
