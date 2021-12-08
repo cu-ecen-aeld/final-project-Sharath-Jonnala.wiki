@@ -26,6 +26,8 @@ We shall use the Nokia5110 LCD to display the 2D shapes on the receiver Raspberr
 
 - [ArmbianIO library](https://github.com/bitbank2/ArmbianIO)
 
+- [FastLED library](https://github.com/FastLED/FastLED)
+
 ## Previously Discussed Contents
 We shall make use of our learnings from the assignments about socket communication for our project, since we use this to talk between our two Raspberry Pis. We shall also use the learnings and usage of Buildroot that we studied in this course for this project.  
 
