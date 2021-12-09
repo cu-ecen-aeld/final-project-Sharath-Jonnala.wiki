@@ -78,3 +78,4 @@ Link for schedule Page [Schedule-Page-link](https://github.com/cu-ecen-aeld/fina
 ## Demo Video Links
 
 [Link to Sharath's Demo video](https://drive.google.com/file/d/1sX2ox3o0TWFlJiuCQI57radafTuEK_u1/view?usp=sharing)
+[Link to Chaithra's Demo video](https://drive.google.com/file/d/1wYzMX-h_7sxUKfBf0EAS1R-j5JIcwm7U/view?usp=sharing)
